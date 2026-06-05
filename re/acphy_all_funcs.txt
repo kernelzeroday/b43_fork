@@ -1,0 +1,15 @@
+18 0000000000152a35 wlapi_bmac_phyclk_fgc
+14 0000000000152a74 wlapi_bmac_phy_reset
+75 0000000000090bda wlc_acphy_set_sc[...]
+206 000000000002965b wlc_acphy_txctl0_calc
+307 000000000003102a wlc_acphy_txctl1_calc
+160 0000000000029170 wlc_acphy_txctl2_calc
+37 0000000000065006 wlc_bmac_macphyc[...]
+65 000000000006502b wlc_bmac_phyclk_fgc
+42 0000000000061113 wlc_bmac_phy_iov[...]
+1124 00000000000659ae wlc_bmac_phy_reset
+6189 00000000000a194f wlc_phy_attach_acphy
+1260 00000000000b13b5 wlc_phy_cals_acphy
+100 0000000000097b38 wlc_phy_deaf_acphy
+346 000000000009266e wlc_phydump_aci_acphy
+1098 00000000000ab82c wlc_phy_tx_tone_acphy

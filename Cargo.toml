@@ -1,0 +1,17 @@
+[package]
+name = "bcm4360"
+version = "0.1.0"
+edition = "2021"
+description = "Open-source Rust driver for Broadcom BCM4360 (14e4:43a0) 802.11ac WiFi"
+license = "GPL-2.0-only"
+
+[lib]
+name = "bcm4360"
+path = "src/lib.rs"
+
+[[bin]]
+name = "probe"
+path = "src/bin/probe.rs"
+
+[dependencies]
+libc = "0.2"
